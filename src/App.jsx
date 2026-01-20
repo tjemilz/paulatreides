@@ -10,9 +10,9 @@ function App() {
         <div className="hero-content">
           <h1 className="main-title">
             <span className="title-line">PAUL</span>
-            <span className="title-line">ATRÉIDES</span>
+            <span className="title-line">ATREIDES</span>
           </h1>
-          <p className="subtitle">Muad'Dib • Kwisatz Haderach • Empereur de l'Univers Connu</p>
+          <p className="subtitle">Muad'Dib • Kwisatz Haderach • Emperor of the Known Universe</p>
         </div>
         <div className="sand-divider"></div>
       </header>
@@ -20,105 +20,105 @@ function App() {
       {/* Biography Content */}
       <main className="content">
         <section className="bio-section">
-          <h2 className="section-title">Les Origines</h2>
+          <h2 className="section-title">The Origins</h2>
           <div className="text-content">
             <p>
-              Né en 10191 après la fondation de la Guilde Spatiale, Paul Atréides est le fils du Duc Leto Atréides 
-              et de Dame Jessica, concubine du Duc et membre du Bene Gesserit. Élevé sur la planète océanique de 
-              Caladan, Paul reçoit une éducation princière, formé aux arts du combat par Gurney Halleck et Duncan Idaho, 
-              ainsi qu'aux sciences mentales par Thufir Hawat, Mentat de la Maison Atréides.
+              Born in the year 10191 after the founding of the Spacing Guild, Paul Atreides is the son of Duke Leto Atreides 
+              and Lady Jessica, the Duke's concubine and a member of the Bene Gesserit. Raised on the ocean planet of 
+              Caladan, Paul receives a princely education, trained in the arts of combat by Gurney Halleck and Duncan Idaho, 
+              as well as in the mental sciences by Thufir Hawat, Mentat to House Atreides.
             </p>
             <p>
-              Sa mère, en désobéissant aux ordres du Bene Gesserit qui souhaitaient une fille, lui transmet 
-              secrètement les enseignements de la Voix et d'autres pratiques réservées aux sœurs. Cette décision 
-              façonnera le destin de l'univers entier.
+              His mother, disobeying the Bene Gesserit orders who wanted a daughter, secretly transmits to him 
+              the teachings of the Voice and other practices reserved for the sisters. This decision 
+              will shape the destiny of the entire universe.
             </p>
           </div>
         </section>
 
         <section className="bio-section">
-          <h2 className="section-title">L'Arrivée sur Arrakis</h2>
+          <h2 className="section-title">The Arrival on Arrakis</h2>
           <div className="text-content">
             <p>
-              En 10191, l'Empereur Padishah Shaddam IV ordonne à la Maison Atréides de quitter Caladan pour 
-              prendre le contrôle d'Arrakis, la planète désertique également connue sous le nom de Dune. Cette 
-              planète est l'unique source de l'Épice Gériatrique, la substance la plus précieuse de l'univers, 
-              essentielle aux voyages spatiaux et à la longévité.
+              In 10191, Emperor Padishah Shaddam IV orders House Atreides to leave Caladan and 
+              take control of Arrakis, the desert planet also known as Dune. This 
+              planet is the sole source of the Geriatric Spice, the most precious substance in the universe, 
+              essential for space travel and longevity.
             </p>
             <p>
-              Ce transfert de fief est en réalité un piège orchestré par l'Empereur et le Baron Vladimir Harkonnen, 
-              ancien maître d'Arrakis et ennemi juré des Atréides. Peu après leur arrivée, les Harkonnen attaquent 
-              avec le soutien des terribles Sardaukar, les troupes d'élite de l'Empereur.
+              This fief transfer is actually a trap orchestrated by the Emperor and Baron Vladimir Harkonnen, 
+              former master of Arrakis and sworn enemy of the Atreides. Shortly after their arrival, the Harkonnens attack 
+              with the support of the terrible Sardaukar, the Emperor's elite troops.
             </p>
           </div>
         </section>
 
         <section className="bio-section">
-          <h2 className="section-title">La Transformation</h2>
+          <h2 className="section-title">The Transformation</h2>
           <div className="text-content">
             <p>
-              Après la chute de la Maison Atréides et la mort de son père, Paul et sa mère trouvent refuge 
-              auprès des Fremen, le peuple du désert d'Arrakis. Les Fremen reconnaissent en Paul les signes 
-              du Mahdi, le messie prophétisé par leurs légendes, plantées des siècles plus tôt par la 
-              Missionaria Protectiva du Bene Gesserit.
+              After the fall of House Atreides and the death of his father, Paul and his mother find refuge 
+              among the Fremen, the desert people of Arrakis. The Fremen recognize in Paul the signs 
+              of the Mahdi, the messiah prophesied by their legends, planted centuries earlier by the 
+              Missionaria Protectiva of the Bene Gesserit.
             </p>
             <p>
-              Paul prend le nom de Muad'Dib, inspiré de la souris du désert qui s'adapte et survit dans 
-              les conditions les plus hostiles. Il maîtrise l'art de chevaucher les vers des sables géants, 
-              les Shai-Hulud, créateurs de l'Épice. Son exposition continue à l'Épice éveille ses capacités 
-              de prescience, lui permettant de voir les multiples futurs possibles.
+              Paul takes the name Muad'Dib, inspired by the desert mouse that adapts and survives in 
+              the most hostile conditions. He masters the art of riding the giant sandworms, 
+              the Shai-Hulud, creators of the Spice. His continued exposure to the Spice awakens his abilities 
+              of prescience, allowing him to see multiple possible futures.
             </p>
           </div>
         </section>
 
         <section className="bio-section">
-          <h2 className="section-title">Le Kwisatz Haderach</h2>
+          <h2 className="section-title">The Kwisatz Haderach</h2>
           <div className="text-content">
             <p>
-              Paul découvre qu'il est le Kwisatz Haderach, l'Être Suprême que le Bene Gesserit tentait 
-              de créer depuis des millénaires à travers un programme d'élevage sélectif. Cette mutation 
-              génétique lui permet d'accéder à la mémoire ancestrale complète, incluant les lignées 
-              masculine et féminine - un exploit impossible pour les Révérendes Mères.
+              Paul discovers that he is the Kwisatz Haderach, the Supreme Being that the Bene Gesserit had been trying 
+              to create for millennia through a selective breeding program. This genetic 
+              mutation allows him to access the complete ancestral memory, including both the male 
+              and female lineages - a feat impossible for the Reverend Mothers.
             </p>
             <p>
-              En buvant l'Eau de Vie, le poison mortel transformé par une Révérende Mère mourante, Paul 
-              transcende ses limites humaines. Sa conscience s'étend à travers l'espace et le temps, 
-              lui révélant le Sentier d'Or - le chemin étroit qui mène à la survie de l'humanité à travers 
-              des millénaires de souffrance.
+              By drinking the Water of Life, the deadly poison transformed by a dying Reverend Mother, Paul 
+              transcends his human limits. His consciousness extends through space and time, 
+              revealing to him the Golden Path - the narrow way that leads to humanity's survival through 
+              millennia of suffering.
             </p>
           </div>
         </section>
 
         <section className="bio-section">
-          <h2 className="section-title">Le Jihad</h2>
+          <h2 className="section-title">The Jihad</h2>
           <div className="text-content">
             <p>
-              Menant les Fremen, guerriers les plus redoutables de l'univers, Paul lance une guerre sainte 
-              qui balaie la galaxie. En l'espace de douze ans, son Jihad conquiert l'univers connu, renversant 
-              l'Empereur Shaddam IV et exterminant les Harkonnen. Paul épouse la princesse Irulan, fille de 
-              l'Empereur déchu, consolidant ainsi sa position comme nouvel Empereur.
+              Leading the Fremen, the most formidable warriors in the universe, Paul launches a holy war 
+              that sweeps across the galaxy. Within twelve years, his Jihad conquers the known universe, overthrowing 
+              Emperor Shaddam IV and exterminating the Harkonnens. Paul marries Princess Irulan, daughter of 
+              the deposed Emperor, thus consolidating his position as the new Emperor.
             </p>
             <p>
-              Cependant, malgré ses efforts pour contenir la violence, le Jihad qu'il a déclenché coûte la 
-              vie à 61 milliards d'êtres humains à travers l'univers. Paul se trouve prisonnier de sa propre 
-              prescience, incapable de dévier du chemin qu'il a lui-même vu et qui mène à cette horreur.
+              However, despite his efforts to contain the violence, the Jihad he has unleashed costs the 
+              lives of 61 billion human beings throughout the universe. Paul finds himself prisoner of his own 
+              prescience, unable to deviate from the path he himself has seen and which leads to this horror.
             </p>
           </div>
         </section>
 
         <section className="bio-section">
-          <h2 className="section-title">L'Héritage</h2>
+          <h2 className="section-title">The Legacy</h2>
           <div className="text-content">
             <p>
-              L'histoire de Paul Atréides est celle d'une tragédie classique - un héros aux capacités 
-              surhumaines, piégé par ses propres visions et les attentes messianiques d'un peuple. Son 
-              règne transforme à jamais l'équilibre du pouvoir dans l'univers, mais au prix d'un océan 
-              de sang et de la perte de sa propre humanité.
+              The story of Paul Atreides is that of a classic tragedy - a hero with superhuman 
+              abilities, trapped by his own visions and the messianic expectations of a people. His 
+              reign forever transforms the balance of power in the universe, but at the cost of an ocean 
+              of blood and the loss of his own humanity.
             </p>
             <p>
-              Le nom de Muad'Dib résonnera à travers les âges comme celui d'un libérateur et d'un tyran, 
-              d'un prophète et d'un destructeur. Son histoire pose l'éternelle question : le pouvoir absolu 
-              peut-il jamais servir le bien, même entre les mains du plus prescient des hommes ?
+              The name Muad'Dib will resonate through the ages as that of both a liberator and a tyrant, 
+              a prophet and a destroyer. His story raises the eternal question: can absolute power 
+              ever serve the good, even in the hands of the most prescient of men?
             </p>
           </div>
         </section>
@@ -128,13 +128,13 @@ function App() {
       <footer className="footer">
         <div className="quote-section">
           <blockquote className="quote">
-            "Je dois ne pas craindre. La peur tue l'esprit. La peur est la petite mort 
-            qui conduit à l'oblitération totale. J'affronterai ma peur. Je lui permettrai 
-            de passer sur moi, au travers de moi. Et lorsqu'elle sera passée, je tournerai 
-            mon œil intérieur sur son chemin. Et là où elle sera passée, il n'y aura plus rien. 
-            Rien que moi."
+            "I must not fear. Fear is the mind-killer. Fear is the little death 
+            that brings total obliteration. I will face my fear. I will permit it 
+            to pass over me and through me. And when it has gone past, I will turn 
+            the inner eye to see its path. Where the fear has gone there will be nothing. 
+            Only I will remain."
           </blockquote>
-          <cite>— La Litanie contre la Peur, Bene Gesserit</cite>
+          <cite>— The Litany Against Fear, Bene Gesserit</cite>
         </div>
       </footer>
     </div>
